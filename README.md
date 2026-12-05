@@ -1,6 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rounded&color=0d1117&height=180&text=Sufiyaan%20Shaikh&fontSize=56&fontColor=ffffff&fontAlignY=42&desc=aka%20Zord%20—%20Cybersecurity%20Student%20%26%20Builder&descAlignY=68&descSize=16&descColor=00f0ff" width="100%" />
+# Sufiyaan Shaikh
+
+### Cybersecurity Student and Builder
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00F0FF&center=true&vCenter=true&width=600&lines=I+build+practical+security+tools.;Clear+code.+Real+problems.+Measurable+results.)](https://git.io/typing-svg)
 
@@ -53,9 +55,13 @@ I like small, well-built projects: one clear problem, one clean solution, and pr
 
 <div align="center">
 
-![Profile Details](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Shark00O&theme=radical)
+![GitHub stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Shark00O&theme=radical)
 
-![Streak](https://streak-stats.demolab.com?user=Shark00O&theme=radical&hide_border=true&background=0d1117&stroke=00f0ff&ring=ff003c&fire=ffcc00&currStreakLabel=00f0ff&currStreakNum=e6edf3)
+![Repos per language](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Shark00O&theme=radical)
+
+### Contributions
+
+![Contribution graph](https://ghchart.rshah.org/00f0ff/Shark00O)
 
 </div>
 
