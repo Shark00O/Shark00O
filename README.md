@@ -56,12 +56,6 @@ LINUX       █████████████████░░░░░  
 <div align="center">
 // 03 — MISSIONS // FEATURED_PROJECTS
 </div>
-<div align="center">
-[!safe-migrate](https://github.com/Shark00O/safe-migrate)
-[!Row-Signal](https://github.com/Shark00O/Row-Signal)
-[!Superstore Profitability](https://github.com/Shark00O/superstore-profitability)
-[!file-integrity-monitor](https://github.com/Shark00O/file-integrity-monitor)
-</div>
 PROJECT
 TYPE
 THREAT IT KILLS
@@ -77,17 +71,20 @@ Vanity metrics — revenue ≠ profit
 file-integrity-monitor
 Defensive Security
 Tampering, unauthorized file changes, silent compromise
+<p align="center">
+  <a href="https://github.com/Shark00O/safe-migrate"><img src="https://img.shields.io/github/stars/Shark00O/safe-migrate?style=for-the-badge&logo=github&color=0d1117&labelColor=ff003c&logoColor=white" alt="safe-migrate stars" /></a>
+  <a href="https://github.com/Shark00O/Row-Signal"><img src="https://img.shields.io/github/stars/Shark00O/Row-Signal?style=for-the-badge&logo=github&color=0d1117&labelColor=ff003c&logoColor=white" alt="Row-Signal stars" /></a>
+  <a href="https://github.com/Shark00O/file-integrity-monitor"><img src="https://img.shields.io/github/stars/Shark00O/file-integrity-monitor?style=for-the-badge&logo=github&color=0d1117&labelColor=ff003c&logoColor=white" alt="file-integrity-monitor stars" /></a>
+</p>
 Also in the lab: phishing-url-checker — because clicking first and thinking later is how breaches happen.
 
 <div align="center">
 // 04 — SYSTEM_TELEMETRY // GITHUB_STATS
 </div>
 <div align="center">
-!GitHub Stats
-!Top Languages
+!Profile Details
+!Repos per Language
 !Streak
-!Activity Graph
-!Trophies
 </div>
 
 <div align="center">
