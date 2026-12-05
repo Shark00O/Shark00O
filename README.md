@@ -1,54 +1,127 @@
-# Sufiyaan Shaikh
+<div align="center">
+<!-- ══════════ CYBERPUNK HEADER ══════════ -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=SUFIYAAN%20SHAIKH&fontSize=62&fontColor=00f0ff&animation=fadeIn&fontAlignY=36&desc=%3E%20ZORD%20_%20CYBERSECURITY%20OPERATIVE&descAlignY=60&descSize=18" width="100%"/>
+[!Typing SVG](https://git.io/typing-svg)
++ [ SYSTEM ONLINE ] .......... 100%
++ [ FIREWALL ................. ACTIVE ]
++ [ THREAT LEVEL ............. NEON ]
+- [ SLEEP MODE ............... DISABLED ]
+!GitHub followers
+!Profile views
+!Last Commit
+!Open Source
+</div>
 
-**BCA Cybersecurity Student · ECE Foundation · Systems & Security Builder**
+<div align="center">
+// 01 — WHO_AM_I
+</div>
+$ whoami
+> sufiyaan_shaikh // aka ZORD
 
-I build practical tools across low-level systems, web technologies, scripting, and defensive security. My work focuses on turning unfamiliar problems into clear, reproducible implementations with measurable behavior.
+$ cat ./about.txt
+BCA Cybersecurity Student
+Ex-ECE [B.Tech] — I speak hardware AND software
+Builder of practical tools, not tutorial clones
+I learn by breaking things, then rebuilding them stronger
 
-[![GitHub followers](https://img.shields.io/github/followers/Shark00O?style=for-the-badge&logo=github&color=181717)](https://github.com/Shark00O)
-[![Profile views](https://komarev.com/ghpvc/?username=Shark00O&style=for-the-badge&color=0969da)](https://github.com/Shark00O)
+$ ./mission --status
+> Turning unfamiliar problems into clear, reproducible,
+  measurable implementations. No magic. Just evidence.
+"In a world of black boxes, I build glass ones."
+<div align="center">
+// 02 — ARSENAL // TECH_STACK
+</div>
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" />
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
+  <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" />
+</p>
+PYTHON      ████████████████████░░  92%  // automation, security tools, analysis
+C / C++     ███████████████░░░░░░░  74%  // low-level systems, performance
+JAVA        ███████████████░░░░░░░  72%  // OOP, systems
+JAVASCRIPT  ██████████████░░░░░░░░  68%  // web, tooling
+RUST        ███████████░░░░░░░░░░░  55%  // memory-safe systems [LOADING...]
+SQL         ████████████████░░░░░░  78%  // migrations, data
+LINUX       █████████████████░░░░░  85%  // my natural habitat
 
-## About
+<div align="center">
+// 03 — MISSIONS // FEATURED_PROJECTS
+</div>
+<div align="center">
+[!safe-migrate](https://github.com/Shark00O/safe-migrate)
+[!Row-Signal](https://github.com/Shark00O/Row-Signal)
+[!Superstore Profitability](https://github.com/Shark00O/superstore-profitability)
+[!file-integrity-monitor](https://github.com/Shark00O/file-integrity-monitor)
+</div>
+PROJECT
+TYPE
+THREAT IT KILLS
+safe-migrate
+SQL / ORM Auditor
+Destructive migrations, lock-heavy DDL, table rewrites
+Row-Signal
+CSV Diff Engine
+Silent data drift, reordered-row false positives
+Superstore Profitability
+Data Analysis
+Vanity metrics — revenue ≠ profit
+file-integrity-monitor
+Defensive Security
+Tampering, unauthorized file changes, silent compromise
+Also in the lab: phishing-url-checker — because clicking first and thinking later is how breaches happen.
 
-- Pursuing **BCA in Cybersecurity**
-- Previously studied **Electronics and Communication Engineering (B.Tech)**
-- Interested in secure software, systems programming, automation, data analysis, and developer tooling
-- Comfortable moving across Python, Java, JavaScript, C, C++, HTML/CSS, and Rust
-- Learn through small, documented projects and repeatable evidence
+<div align="center">
+// 04 — SYSTEM_TELEMETRY // GITHUB_STATS
+</div>
+<div align="center">
+!GitHub Stats
+!Top Languages
+!Streak
+!Activity Graph
+!Trophies
+</div>
 
-## Languages & Technologies
+<div align="center">
+// 05 — CURRENT_OPERATION
+</div>
+currently_building:
+  - File Integrity Monitor v1.2 — real-world ready, AES-256-GCM, installer, releases
+  - Secure migration tooling that doesn't nuke prod at 3AM
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+currently_learning:
+  - Deeper defensive security + systems internals
+  - Rust for memory-safe low-level tools
 
-## Featured Projects
+open_to:
+  - Collaboration on security, automation, data & developer tools
+  - Breaking [then fixing] interesting problems
+  - "Can you look at this weird bug?" — yes, that's my favourite kind
 
-### [safe-migrate](https://github.com/Shark00O/safe-migrate)
-A zero-dependency skill pack for auditing SQL and ORM database migrations. It detects destructive operations, lock-heavy DDL, table rewrites, missing timeout guards, and suggests expand-and-contract migration guidance.
+fun_fact: >
+  I went from ECE circuits to cybersecurity.
+  Same mindset, different battlefield — signals in, threats out.
 
-**Stack:** Python · SQL · PostgreSQL · MySQL · GitHub Actions
-
-### [Row-Signal](https://github.com/Shark00O/Row-Signal)
-A local CSV comparison utility that identifies added, removed, and edited records by ID, even when rows are reordered.
-
-**Stack:** Python · CSV · CLI · Deterministic diffing
-
-### [Superstore Profitability](https://github.com/Shark00O/superstore-profitability)
-A reproducible retail profitability analysis that separates revenue, margin, discount, and subcategory effects instead of relying on sales volume alone.
-
-**Stack:** Python · Pandas · Data visualization · Reproducible analysis
-
-## GitHub Activity
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Shark00O&show_icons=true&theme=transparent&hide_border=true)
-
-## Connect
-
-Open to collaborating on software, automation, cybersecurity, data analysis, and developer tools.
+<div align="center">
+// 06 — ESTABLISH_CONNECTION
+</div>
+<p align="center">
+  <a href="https://github.com/Shark00O"><img src="https://img.shields.io/badge/GITHUB-%40Shark00O-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+  &nbsp;
+  <a href="https://github.com/Shark00O?tab=repositories"><img src="https://img.shields.io/badge/REPOS-EXPLORE_THE_LAB-00f0ff?style=for-the-badge&logo=github&logoColor=black" /></a>
+</p>
+@@ OPEN CHANNEL @@
+- No spam. No noise.
++ Real projects. Real collaboration. Real security.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer&text=STAY+CURIOUS.+STAY+SECURE.&fontSize=22&fontColor=00f0ff&animation=fadeIn&fontAlignY=50" width="100%"/>
+<div align="center">
+  <sub>// END OF TRANSMISSION // <code>zord@cyber:~$</code> // <i>built in the neon, shipped to prod</i> //</sub>
+</div>
