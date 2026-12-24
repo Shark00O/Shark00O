@@ -4,7 +4,7 @@
 <style>
 .m{font:19px ui-monospace,'Cascadia Code','SF Mono',Menlo,Consolas,'Liberation Mono',monospace}.s{font:14px ui-monospace,'Cascadia Code','SF Mono',Menlo,Consolas,'Liberation Mono',monospace}.n{font:700 46px ui-monospace,'Cascadia Code','SF Mono',Menlo,Consolas,'Liberation Mono',monospace;letter-spacing:-1px}
 .k0{animation:k0 0.50s steps(8) 0.4s both}@keyframes k0{from{transform:translateX(0)}to{transform:translateX(91px)}}.k1{animation:k1 1.79s steps(47) 1.3s both}@keyframes k1{from{transform:translateX(0)}to{transform:translateX(536px)}}.k2{animation:k2 0.57s steps(15) 3.4s both}@keyframes k2{from{transform:translateX(0)}to{transform:translateX(171px)}}.k3{animation:k3 1.82s steps(48) 4.7s both}@keyframes k3{from{transform:translateX(0)}to{transform:translateX(547px)}}.k4{animation:k4 0.53s steps(14) 7.0s both}@keyframes k4{from{transform:translateX(0)}to{transform:translateX(160px)}}.k5{animation:k5 0.68s steps(18) 8.2s both}@keyframes k5{from{transform:translateX(0)}to{transform:translateX(205px)}}
-.cur{animation:cur 1.1s steps(1) infinite}@keyframes cur{50%{opacity:0}}
+.cur{animation:cur 1.1s steps(1) 9s infinite backwards}@keyframes cur{0%,49%{opacity:0}50%,100%{opacity:1}}
 .sweep{animation:sw 6s linear infinite}@keyframes sw{to{transform:rotate(360deg)}}
 .b{animation:bl 6s ease-out infinite both}@keyframes bl{0%{opacity:1}70%,99%{opacity:.18}100%{opacity:1}}
 @media (prefers-reduced-motion:reduce){.k{display:none}.cur,.sweep,.b{animation:none}}

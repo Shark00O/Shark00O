@@ -62,6 +62,8 @@ Reads a database change before it runs, and warns if it could delete data or loc
 </tr>
 </table>
 
+<img src="assets/tools.svg" width="100%" alt="File Integrity Monitor, Phishing Checker, Resume Details Extractor and safe-migrate are ready to use." />
+
 ## 📊 Working with data
 
 - **[RowSignal](https://github.com/Shark00O/Row-Signal)** compares two CSV files and shows what really changed, even if the rows moved around.
